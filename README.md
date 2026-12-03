@@ -6,7 +6,6 @@
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-laglera.vercel.app-111111?style=for-the-badge&logo=vercel&logoColor=white)](https://laglera.vercel.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Hablemos-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/alejandro-laglera-ferrando-a16446348/)
-[![Email](https://img.shields.io/badge/Email-Escríbeme-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:alejandro.web00@gmail.com)
 
 </div>
 
