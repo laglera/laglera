@@ -63,6 +63,4 @@ class Alejandro:
 
 <div align="center">
 
-*« Aprendo construyendo: cada repo de aquí es algo que quería entender mejor. »*
-
 </div>
