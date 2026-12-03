@@ -14,7 +14,7 @@
 class Alejandro:
     ubicacion  = "Sevilla, España"
     rol        = "Programador"
-    aprendiendo = ["Big Data", "Machine Learning"]   # por mi cuenta, siempre
+    aprendiendo = ["Big Data", "Machine Learning"]   # por mi cuenta, autodidacta
     idiomas    = ["Español", "Inglés"]
     estado     = "🟢 Abierto a nuevas oportunidades"
 
