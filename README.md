@@ -4,7 +4,7 @@
 
 **Programador · Datos & Machine Learning · Sevilla 🇪🇸**
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-laglera.vercel.app-111111?style=for-the-badge&logo=vercel&logoColor=white)](https://laglera.vercel.app/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-laglera.com-111111?style=for-the-badge&logo=vercel&logoColor=white)](https://laglera.com/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Hablemos-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/alejandro-laglera-ferrando-a16446348/)
 
 </div>
@@ -31,7 +31,7 @@ class Alejandro:
 | ⚡ [**clima-energia-espana**](https://github.com/laglera/clima-energia-espana) | Pipeline de datos que cruza temperaturas y demanda eléctrica en España | Python |
 | ✅ [**ToDoList Chrome Extension**](https://github.com/laglera/ToDoList-Google-Chrome-Extension) | Gestiona tu lista de tareas directamente desde el navegador | JavaScript |
 
-> 💡 Más en mi [portfolio](https://laglera.vercel.app/) y en la [lista de repos](https://github.com/laglera?tab=repositories).
+> 💡 Más en mi [portfolio](https://laglera.com/) y en la [lista de repos](https://github.com/laglera?tab=repositories).
 
 ---
 
