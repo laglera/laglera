@@ -28,7 +28,7 @@ class Alejandro:
 | Proyecto | Qué hace | Stack |
 |---|---|---|
 | 🐋 [**TheWhaleFiles**](https://github.com/laglera/TheWhaleFiles) | Tracking de las operaciones bursátiles de políticos de EE. UU. | Python |
-| ⚡ [**clima-energia-espana**](https://github.com/laglera/clima-energia-espana) | Pipeline de datos que cruza temperaturas y demanda eléctrica en España | Python |
+| 🌱 [**Kaizu**](https://github.com/laglera/Kaizu-App) | App de hábitos y agenda: tareas diarias que se demuestran con evidencia real | Python · TypeScript |
 | ✅ [**ToDoList Chrome Extension**](https://github.com/laglera/ToDoList-Google-Chrome-Extension) | Gestiona tu lista de tareas directamente desde el navegador | JavaScript |
 
 > 💡 Más en mi [portfolio](https://laglera.com/) y en la [lista de repos](https://github.com/laglera?tab=repositories).
