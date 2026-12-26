@@ -27,6 +27,7 @@ class Alejandro:
 
 | Proyecto | Qué hace | Stack |
 |---|---|---|
+| 🌍 [**Fronteras**](https://fronterasgame.pages.dev) | Juego de estrategia multijugador en tiempo real sobre el mapa del mundo, para 2 a 4 jugadores. Se juega en el navegador | TypeScript · React · Cloudflare |
 | 🐋 [**TheWhaleFiles**](https://github.com/laglera/TheWhaleFiles) | Tracking de las operaciones bursátiles de políticos de EE. UU. | Python |
 | 🌱 [**Kaizu**](https://github.com/laglera/Kaizu-App) | App de hábitos y agenda: tareas diarias que se demuestran con evidencia real | Python · TypeScript |
 | ✅ [**ToDoList Chrome Extension**](https://github.com/laglera/ToDoList-Google-Chrome-Extension) | Gestiona tu lista de tareas directamente desde el navegador | JavaScript |
@@ -47,7 +48,7 @@ class Alejandro:
 
 **Web & Plataformas**
 <br>
-<img src="https://skillicons.dev/icons?i=astro,tailwind,nodejs,vercel,cloudflare,wordpress" alt="Web" />
+<img src="https://skillicons.dev/icons?i=react,astro,tailwind,nodejs,vercel,cloudflare,wordpress" alt="Web" />
 
 **Herramientas**
 <br>
